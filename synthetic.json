@@ -1,0 +1,11 @@
+{
+  "tasks": [
+    {"id":"release","title":"Ship synthetic rain-alert demo","evidence":["Synthetic acceptance checklist completed"]},
+    {"id":"ui","title":"Display an accessible alert","evidence":["Synthetic keyboard navigation test passed"]},
+    {"id":"api","title":"Return a consistent forecast","evidence":["Synthetic contract test passed"]},
+    {"id":"sensor","title":"Validate simulated sensor readings","evidence":[]},
+    {"id":"privacy","title":"Confirm no real locations are stored","evidence":[]},
+    {"id":"unrelated","title":"Draft next month's demo","evidence":[]}
+  ],
+  "dependencies": [["release","ui"],["release","api"],["ui","api"],["api","sensor"],["release","privacy"]]
+}

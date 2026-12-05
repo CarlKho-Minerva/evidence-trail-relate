@@ -1,0 +1,16 @@
+test_cli_boundary_and_failure (test_app.EvidenceTests.test_cli_boundary_and_failure) ... ok
+test_depth_and_path_budgets (test_app.EvidenceTests.test_depth_and_path_budgets) ... ok
+test_invalid_input (test_app.EvidenceTests.test_invalid_input) ... ok
+test_loader_rolls_back_on_sdk_failure (test_app.EvidenceTests.test_loader_rolls_back_on_sdk_failure) ... ok
+test_malformed_files (test_app.EvidenceTests.test_malformed_files) ... ok
+test_no_query_injection (test_app.EvidenceTests.test_no_query_injection) ... ok
+test_real_version (test_app.EvidenceTests.test_real_version) ... ok
+test_repair_with_real_transaction (test_app.EvidenceTests.test_repair_with_real_transaction) ... ok
+test_sdk_error_and_recovery (test_app.EvidenceTests.test_sdk_error_and_recovery) ... ok
+test_transitive_gaps_and_reconvergence (test_app.EvidenceTests.test_transitive_gaps_and_reconvergence) ... ok
+test_unknown_target (test_app.EvidenceTests.test_unknown_target) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.010s
+
+OK

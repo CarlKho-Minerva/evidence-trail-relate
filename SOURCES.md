@@ -42,20 +42,22 @@ https://relatedb.ai/docs/get-started/python/
 
 > Every call is synchronous, and a connection belongs to the thread that opened it.
 
-The documentation is marked verified against 1.5.0. Its examples show parameter dictionaries, `autocommit = False`, `commit()`, `rollback()`, `relate.ProgrammingError`, and context-managed connections. All these core surfaces are used or tested here. A test discovered that `.single()` on zero rows raises ResultNotSingleError; the unknown-target check was corrected to inspect the rows rather than assume a null result.
+The documentation is marked verified against 1.5.0. Its examples show parameter dictionaries, `autocommit = False`, `commit()`, `rollback()`, `relate.ProgrammingError`, and context-managed connections. The app or its tests exercise each of these documented API features. A test discovered that `.single()` on zero rows raises ResultNotSingleError; the unknown-target check was corrected to inspect the rows rather than assume a null result.
 
 https://github.com/relatedb/relate
 https://raw.githubusercontent.com/relatedb/relate/main/LICENSE
 
-The public raw LICENSE was fetched successfully and shows Apache License 2.0. The locally installed wheel's own LICENSE was separately copied into third_party; its metadata classifies Apache Software License. Exact package metadata and dependency declarations: artifacts/package-metadata.txt and artifacts/dependencies.json.
+The public raw LICENSE was fetched successfully and shows Apache License 2.0. The locally installed wheel's own LICENSE was separately copied into third_party; its metadata classifies Apache Software License. The installed version is asserted by the executable test suite. Runtime dependency declarations can also be inspected from the pinned published distribution; the binary wheel is not bundled here.
 
 ## Dependency inventory
 
-- relate-db 1.5.0, official Python native bindings and embedded Rust engine; Apache-2.0. Source: https://github.com/relatedb/relate ; distribution: https://pypi.org/project/relate-db/1.5.0/ . Exact tested wheel and SHA-256 in artifacts/wheel-sha256.txt. No required external Python runtime dependencies without extras. This does not assert an audited inventory of every Rust crate compiled into the wheel; the submitter can obtain the release's native dependency notices/SBOM if needed.
+- relate-db 1.5.0, official Python native bindings and embedded Rust engine; Apache-2.0. Source: https://github.com/relatedb/relate ; distribution: https://pypi.org/project/relate-db/1.5.0/ . The exact tested wheel digest is retained in verification/wheel-sha256.txt. No required external Python runtime dependencies without extras. This does not assert an audited inventory of every Rust crate compiled into the wheel; the submitter can obtain the release's native dependency notices/SBOM if needed.
 - Python 3.14 local interpreter, Python Software Foundation license, pre-existing host tool. Application only uses standard-library modules plus Relate. Python interpreter was not redistributed.
 - pip and venv: installation tooling, not application dependencies. Inventory is recorded by pip inspect; no browser/visualization/LLM framework installed.
 - Original app, tests, measurements, synthetic datasets, CSS/HTML and documentation: newly created in this run, MIT license. No previous project code, external assets, or private data.
 
-Evidence-use note: official SDK documentation supports the API descriptions; local tests check implementation behavior rather than trusting documentation alone. Synthetic fixtures illustrate dependency effects without exporting private project records, but they do not establish real-world release readiness. Provider-extracted rules are provisional because direct retrieval failed; confirm them on the issuer's native page before submitting.
+Evidence-use note: official SDK documentation supports the API descriptions; local tests check implementation behavior rather than trusting documentation alone. Synthetic fixtures illustrate dependency effects without exporting private project records, but they do not establish real-world release readiness. The executor subsequently read the issuer's native rules on December 5, 2026. They confirm the new-project, meaningful Relate use, public repository/topic, two-minute-or-shorter demo and significant AI-use disclosure requirements. Eligibility excludes government-agency employees and their immediate family and household members; that family/household fact remains unverified, so this publication is not a contest submission.
+
+For provenance checks, rules come first because they define the submission requirements; SDK references explain the implementation, then licenses close the audit trail. An SDK-first order would help developers reach API references sooner but delay the eligibility warning.
 
 No Relate logo or mascot is used or modified. No source repo was cloned, git initialized, remote created, or package installer script piped into a shell. A platform wheel was installed directly inside the state-local virtual environment.
